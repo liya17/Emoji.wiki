@@ -46,16 +46,17 @@ People love to use photos to express how they are feeling. Emojis are fun ways t
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * EmojiTableViewCell
 * View Controllers
   * CameraViewController
   * LibraryViewController
   * KeyboardViewController
+  * EditViewController
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+* Emoji
 
 [Back to top ^](#)
 
